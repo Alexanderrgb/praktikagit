@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация | Viasna.Travel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #c8e0c0 0%, #9cbb8a 100%);
+            font-family: 'Segoe UI', 'Roboto', system-ui, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .register-box {
+            max-width: 480px;
+            width: 100%;
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            border: 1px solid #e0efd3;
+        }
+
+        .top-header {
+            background: #1e4a2f;
+            padding: 24px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .top-header h1 {
+            font-size: 32px;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        .top-header p {
+            font-size: 14px;
+            opacity: 0.85;
+            margin-top: 6px;
+        }
+
+        .form-container {
+            padding: 32px 30px 35px;
+        }
+
+        .field {
+            margin-bottom: 22px;
+        }
+
+        .field label {
+            display: block;
+            font-weight: 600;
+            font-size: 14px;
+            color: #2a5a3a;
+            margin-bottom: 8px;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 16px;
+            border: 2px solid #e2ecd9;
+            border-radius: 18px;
+            background: white;
+            transition: 0.2s;
+            font-family: inherit;
+            outline: none;
+        }
+
+        .field input:focus {
+            border-color: #1e7b48;
+            box-shadow: 0 0 0 3px rgba(30, 123, 72, 0.1);
+        }
+
+        .agree-line {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 24px 0 20px;
+        }
+
+        .agree-line input {
+            width: 18px;
+            height: 18px;
+            accent-color: #1e4a2f;
+            cursor: pointer;
+        }
+
+        .agree-line label {
+            font-size: 14px;
+            color: #3d5a3b;
+            font-weight: 500;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: #1e4a2f;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.15s;
+            font-family: inherit;
+            margin-top: 8px;
+        }
+
+        .btn-submit:hover {
+            background: #0f3822;
+            transform: scale(0.98);
+        }
+
+        .error-note {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 24px;
+            color: #7f8c6e;
+            border-top: 1px solid #e5efdb;
+            padding-top: 18px;
+        }
+
+        .error-note span {
+            background: #f4f9ef;
+            padding: 4px 10px;
+            border-radius: 50px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="register-box">
+    <div class="top-header">
+        <h1>Viasna.Travel</h1>
+        <p>Путешествуй по Беларуси</p>
+    </div>
+
+    <div class="form-container">
+        <!-- 
+            ФОРМА ОТПРАВЛЯЕТ НА 404.HTML
+        -->
+        <form action="404.html" method="GET">
+            <div class="field">
+                <label>👤 Имя</label>
+                <input type="text" name="name" placeholder="Александр" required>
+            </div>
+
+            <div class="field">
+                <label>📞 Телефон</label>
+                <input type="tel" name="phone" placeholder="+375 29 123-45-67" required>
+            </div>
+
+            <div class="field">
+                <label>✉️ Электронная почта</label>
+                <input type="email" name="gmail" placeholder="primer@mail.ru" required>
+            </div>
+
+            <div class="field">
+                <label>🔒 Пароль</label>
+                <input type="password" name="password" placeholder="минимум 6 символов" required>
+            </div>
+
+            <div class="agree-line">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">✅ Я согласен с правилами Viasna.Travel</label>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                Зарегистрироваться
+            </button>
+        </form>
+
+        <div class="error-note">
+            ⚠️ <span>демо-режим</span> — после нажатия откроется <strong>404.html</strong>
+        </div>
+
+        <p style="text-align:center;margin-top:20px;font-size:14px">
+            <a href="index.html" style="color:#1e4a2f">← На главную</a> ·
+            <a href="privacy.html" style="color:#1e4a2f">Политика</a> ·
+            <a href="about.html" style="color:#1e4a2f">О разработчике</a>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

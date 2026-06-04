@@ -1,0 +1,235 @@
+	<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viasna.Travel - Активные маршруты Беларуси</title>
+    <link rel="author" href="https://vk.com/sudnik_alexandr">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="images/logo.png">
+</head>
+<body>
+
+    <div class="hamburger-menu">
+        <input id="menu__toggle" type="checkbox"/>
+        <label class="menu__btn" for="menu__toggle"><span></span></label>
+        <ul class="menu__box">
+            <li><a class="menu__item" href="index.html">🏠 Главная</a></li>
+            <li class="menu__item-has-children">
+                <a class="menu__item" href="index.html#routes">🚴 Маршруты</a>
+                <ul class="menu__submenu">
+                    <li><a class="menu__item" href="page.html">Пешеходные тропы</a></li>
+                    <li><a class="menu__item" href="page.html">Велосипедные треки</a></li>
+                    <li><a class="menu__item" href="page.html">Семейные прогулки</a></li>
+                    <li><a class="menu__item" href="404.html">Экстремальный треккинг</a></li>
+                </ul>
+            </li>
+            <li class="menu__item-has-children">
+                <a class="menu__item" href="404.html">🗺️ Регионы</a>
+                <ul class="menu__submenu">
+                    <li><a class="menu__item" href="404.html">Брестская область</a></li>
+                    <li><a class="menu__item" href="404.html">Гродненская область</a></li>
+                    <li><a class="menu__item" href="404.html">Минская область</a></li>
+                    <li><a class="menu__item" href="404.html">Витебская область</a></li>
+                    <li><a class="menu__item" href="404.html">Могилёвская область</a></li>
+                    <li><a class="menu__item" href="404.html">Гомельская область</a></li>
+                </ul>
+            </li>
+            <li><a class="menu__item" href="galery.html">📷 Галерея</a></li>
+            <li><a class="menu__item" href="blog.html">📝 Блог</a></li>
+            <li><a class="menu__item" href="sitemap.html">🗺️ Карта</a></li>
+            <li><a class="menu__item" href="index.html#login">🔐 Войти</a></li>
+        </ul>
+    </div>
+
+  <header class="header">
+    <div class="header-content">
+        <!-- Логотип -->
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Viasna.Travel" width="36">
+            <div>Viasna.Travel</div>
+        </a>
+
+        <!-- Кнопка регистрации -->
+        <a href="form.html" class="header-auth-btn">
+            <i class="fas fa-user-plus"></i> <!-- Иконка -->
+            <span>Регистрация</span>
+        </a>
+    </div>
+</header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Открой Беларусь по-новому</div>
+            <h1>Открой дикую красоту Беларуси</h1>
+            <p>Исследуйте первозданные леса, бескрайние озера и исторические тропы. Найдите идеальный маршрут для вашего приключения.</p>
+            <div class="hero-buttons">
+                <a href="index.html#routes" class="btn btn-primary" title="Перейти к маршрутам">Найти маршрут</a>
+                <a href="about.html" class="btn btn-secondary" title="О проекте">О проекте</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="main-container" id="routes">
+        <main>
+            <h2 class="section-title">Избранные маршруты</h2>
+
+            <article class="route-card">
+                <div class="route-image route-image--naliboki">
+                    <span class="route-badge">Велосипед</span>
+                </div>
+                <div class="route-info">
+                    <h3>Налибокская пуща — Зеленое сердце</h3>
+                    <p class="route-description">45-километровый маршрут через крупнейший лесной комплекс Беларуси. Идеально для гравийных велосипедов и любителей природы. Пройдите по древним тропам, где когда-то бродили зубры.</p>
+                    <div class="route-meta">
+                        <span><i class="far fa-clock"></i> 4-6 часов</span>
+                        <span><i class="fas fa-signal"></i> Средний</span>
+                    </div>
+                    <a href="page.html" class="view-route-link" title="Подробнее о маршруте">СМОТРЕТЬ МАРШРУТ →</a>
+                </div>
+            </article>
+
+            <article class="route-card">
+                <div class="route-image route-image--braslav">
+                    <span class="route-badge">Пешком</span>
+                </div>
+                <div class="route-info">
+                    <h3>Браславские озера</h3>
+                    <p class="route-description">Живописный пеший маршрут вокруг системы озер в национальном парке. Потрясающие виды, чистый воздух и возможность искупаться в кристально чистой воде.</p>
+                    <div class="route-meta">
+                        <span><i class="far fa-clock"></i> 5-7 часов</span>
+                        <span><i class="fas fa-signal"></i> Легкий</span>
+                    </div>
+                    <a href="page.html" class="view-route-link">СМОТРЕТЬ МАРШРУТ →</a>
+                </div>
+            </article>
+
+            <article class="route-card">
+                <div class="route-image route-image--zamki">
+                    <span class="route-badge">Велосипед</span>
+                </div>
+                <div class="route-info">
+                    <h3>Замковый пояс: Мир — Несвиж</h3>
+                    <p class="route-description">120 км через два величественных замка ЮНЕСКО. Асфальтированные велодорожки, агроусадьбы для ночлега и поддержка багажа. Идеально для вело-туристов.</p>
+                    <div class="route-meta">
+                        <span><i class="far fa-clock"></i> 2 дня</span>
+                        <span><i class="fas fa-signal"></i> Средний</span>
+                    </div>
+                    <a href="page.html" class="view-route-link">СМОТРЕТЬ МАРШРУТ →</a>
+                </div>
+            </article>
+
+            <article class="route-card">
+                <div class="route-image route-image--puscha">
+                    <span class="route-badge">Пешком</span>
+                </div>
+                <div class="route-info">
+                    <h3>Беловежская пуща: Тропа зубра</h3>
+                    <p class="route-description">Экотропа в старейшем лесу Европы. Увидьте зубров в естественной среде, посетите музей природы и прогуляйтесь по вековым дубравам.</p>
+                    <div class="route-meta">
+                        <span><i class="far fa-clock"></i> 3-4 часа</span>
+                        <span><i class="fas fa-signal"></i> Легкий</span>
+                    </div>
+                    <a href="page.html" class="view-route-link">СМОТРЕТЬ МАРШРУТ →</a>
+                </div>
+            </article>
+
+            <article class="route-card">
+                <div class="route-image route-image--family">
+                    <span class="route-badge">Семейный</span>
+                </div>
+                <div class="route-info">
+                    <h3>Бобровая тропа: Семейный выходной</h3>
+                    <p class="route-description">8-километровый маршрут для всей семьи. Наблюдение за бобрами, мастер-класс по ориентированию, пикник на природе. Подходит для детей от 6 лет.</p>
+                    <div class="route-meta">
+                        <span><i class="far fa-clock"></i> 2-3 часа</span>
+                        <span><i class="fas fa-signal"></i> Очень легкий</span>
+                    </div>
+                    <a href="page.html" class="view-route-link">СМОТРЕТЬ МАРШРУТ →</a>
+                </div>
+            </article>
+
+            <div class="login-section" id="login">
+                <h3>Вход на сайт</h3>
+                <form class="login-form" action="404.html" method="get">
+                    <input type="text" name="name" placeholder="Ваше имя" required title="Введите ваше имя">
+                    <input type="email" name="email" placeholder="Электронная почта" required title="Введите вашу электронную почту">
+                    <input type="password" name="pass" placeholder="Пароль" required title="Введите пароль">
+                    <button type="submit" title="Отправить форму"><i class="fas fa-sign-in-alt"></i> Отправить</button>
+                </form>
+                <p class="form-note">* после нажатия «Отправить» вы попадёте на страницу 404</p>
+            </div>
+        </main>
+
+        <aside>
+            <div class="sidebar-box">
+                <h4>💡 Советы</h4>
+                <ul class="sidebar-list">
+                    <li>✓ Защита от клещей: носите длинные носки</li>
+                    <li>✓ Скачайте офлайн-карты заранее</li>
+                    <li>✓ Берите запас воды и перекус</li>
+                </ul>
+            </div>
+            <div class="sidebar-box">
+                <h4><a href="galery.html">📷 Галерея</a></h4>
+                <div class="gallery-mini">
+                    <img src="images/gallery-1.jpg" alt="Маршрут 1">
+                    <img src="images/gallery-2.jpg" alt="Маршрут 2">
+                    <img src="images/gallery-3.jpg" alt="Маршрут 3">
+                </div>
+            </div>
+            <div class="sidebar-box">
+                <h4>🤝 Сообщество</h4>
+                <p class="sidebar-list">
+                    Присоединяйтесь к нам! Делитесь маршрутами и находите попутчиков.
+                </p>
+                <a href="form.html" class="community-link">Зарегистрироваться →</a>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>🌿 О проекте</h4>
+                <p>Viasna.Travel — авторские туры по Беларуси. Погружение в природу и традиции.</p>
+                <div class="social-icons">
+                    <a href="404.html" title="Инстаграм"><i class="fab fa-instagram"></i></a>
+                    <a href="404.html" title="Телеграм"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="https://vk.com/sudnik_alexandr" title="ВКонтакте"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>🗺️ Карта сайта</h4>
+                <a href="index.html">Главная</a>
+                <a href="index.html#routes">Маршруты</a>
+                <a href="404.html">Регионы</a>
+                <a href="blog.html">Блог</a>
+                <a href="galery.html">Галерея</a>
+                <a href="form.html">Регистрация</a>
+                <a href="privacy.html">Политика конфиденциальности</a>
+            </div>
+            <div class="footer-col">
+                <h4>📞 Контакты</h4>
+                <p><i class="fas fa-phone"></i> <a href="tel:+3752911111">+375 (29) 111-11-11</a></p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:welcome@viasna.by">welcome@viasna.by</a></p>
+                <p><i class="fas fa-map-marker-alt"></i> Барановичи, ул. Брестская, 13</p>
+            </div>
+            <div class="footer-col">
+                <h4>ℹ️ Информация</h4>
+                <a href="about.html">👨‍💻 О разработчике</a>
+                <a href="sitemap.html">Карта сайта</a>
+                <a href="sitemap.xml" title="XML для поисковиков">Карта сайта (XML)</a>
+                <a href="http://www.bartc.by" target="_blank">🎓 Сайт колледжа</a>
+                <a href="404.html">📦 Исходный код</a>
+                <a href="404.html">📄 Отчёт по практике</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Viasna.Travel — Все права защищены. Учебный проект. Судник А.Н., группа 377.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
